@@ -1,0 +1,35 @@
+body {
+background-color: black;
+}
+fieldset {
+    background-color: white;
+    margin: 0 auto;
+    margin-top: 50px;
+    width: 300px;
+    height: 420px;
+    border-radius: 5px;
+    align-items: center;
+    text-align: center;
+}
+
+button {
+    width: 200px;
+    height: 25px;
+    background-color: black;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: white;
+    color: black;
+}
+
+div {
+    font-family: cursive;
+}
+
+input {
+    height: 18px;
+    width: 200px;
+}

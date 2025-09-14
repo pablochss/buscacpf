@@ -1,0 +1,95 @@
+[
+    {
+        "id": 1,
+        "cpf": 12345678900,
+        "nome": "Rodrigo",
+        "sobrenome": "Garro",
+        "cidade": "General Pico",
+        "pais": "Argentina",
+        "link": "https://corinthians.com",
+        "imagem": "<img src='img/garro.png' height='100px'>"
+    },
+    {
+        "id": 2,
+        "cpf": 98765432100,
+        "nome": "Yuri",
+        "sobrenome": "Alberto",
+        "cidade": "São José dos Campos, SP",
+        "pais": "Brasil",
+        "link": "https://corinthians.com/",
+        "imagem": "<img src='img/yuri.png' height='150px'>"
+    },
+    {
+        "id": 3,
+        "cpf": 32165498700,
+        "nome": "Hugo",
+        "sobrenome": "Souza",
+        "cidade": "Duque de Caxias, RJ",
+        "pais": "Brasil",
+        "imagem": "<img src='img/hugo.png' height='150px'>"
+    },
+    {
+        "id": 4,
+        "cpf": 45678912300,
+        "nome": "Memphis",
+        "sobrenome": "Depay",
+        "cidade": "Moordrecht",
+        "pais": "Holanda", 
+        "imagem": "<img src='img/memphis.png' height='150px'>"
+    },
+    {
+        "id": 5,
+        "cpf": 74185296300,
+        "nome": "André",
+        "sobrenome": "Carrillo",
+        "cidade": "Lima",
+        "pais": "Peru",
+        "imagem": "<img src='img/carrillo.png' height='150px'>"
+    },
+    {
+        "id": 6,
+        "cpf": 15935725800,
+        "nome": "Matheus",
+        "sobrenome": "Bidu",
+        "cidade": "São Paulo",
+        "pais": "Brasil",
+        "imagem": "<img src='img/bidu.png' height='150px'>"
+    },
+    {
+        "id": 7,
+        "cpf": 25845678900,
+        "nome": "Matheuzinho",
+        "sobrenome": "",
+        "cidade": "Londrina",
+        "pais": "Brasil",
+        "imagem": "<img src='img/matheuzinho.png' height='150px'>"
+    },
+    {
+        "id": 8,
+        "cpf": 36985214700,
+        "nome": "José",
+        "sobrenome": "Martínez",
+        "cidade": "Maracaibo",
+        "pais": "Venezuela",
+        "imagem": "<img src='img/martinez.png' height='150px'>"
+    },
+    {
+        "id": 9,
+        "cpf": 85274196300,
+        "nome": "Breno",
+        "sobrenome": "Bidon",
+        "cidade": "São Paulo",
+        "pais": "Brasil",
+        "imagem": "<img src='img/breno.png' height='150px'>"
+    },
+    {
+        "id": 10,
+        "cpf": 96314785200,
+        "nome": "Angel",
+        "sobrenome": "Romero",
+        "cidade": "Fernando de La Mora",
+        "pais": "Paraguai",
+        "imagem": "<img src='img/romero.png' height='150px'>"
+    }
+]
+
